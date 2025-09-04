@@ -1,0 +1,3 @@
+linea de codigo 0
+bueno mas informacion proximamente
+<cmath> 
